@@ -1,12 +1,12 @@
 package com.siddharth.cv.shared.detail
 
+import com.siddharth.cv.shared.data.MIFOS_MERGED_PRS
+import com.siddharth.cv.shared.data.UPSTREAM_MERGED_PRS
 import com.siddharth.cv.shared.data.competencies
 import com.siddharth.cv.shared.data.education
 import com.siddharth.cv.shared.data.experience
 import com.siddharth.cv.shared.data.languages
 import com.siddharth.cv.shared.data.metrics
-import com.siddharth.cv.shared.data.MIFOS_MERGED_PRS
-import com.siddharth.cv.shared.data.UPSTREAM_MERGED_PRS
 import com.siddharth.cv.shared.data.openSource
 import com.siddharth.cv.shared.data.profile
 import com.siddharth.cv.shared.data.projects
