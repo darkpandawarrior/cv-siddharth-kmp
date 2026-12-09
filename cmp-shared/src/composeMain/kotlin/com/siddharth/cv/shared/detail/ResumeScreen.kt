@@ -36,6 +36,8 @@ import com.siddharth.cv.shared.data.education
 import com.siddharth.cv.shared.data.experience
 import com.siddharth.cv.shared.data.languages
 import com.siddharth.cv.shared.data.metrics
+import com.siddharth.cv.shared.data.MIFOS_MERGED_PRS
+import com.siddharth.cv.shared.data.UPSTREAM_MERGED_PRS
 import com.siddharth.cv.shared.data.openSource
 import com.siddharth.cv.shared.data.profile
 import com.siddharth.cv.shared.data.projects
@@ -308,8 +310,8 @@ private fun ProjectsAndOpenSource() {
                 )
             }
         }
-        // Rendered from the same openSource list as the homepage so this line can never drift
-        // from the real merged-PR set.
+        // The count is the upstream total (UPSTREAM_MERGED_PRS), not openSource.size: the list is a
+        // curated subset, so its length is not the number of merged PRs.
         BasicText(
             text =
                 buildAnnotatedString {
@@ -317,9 +319,10 @@ private fun ProjectsAndOpenSource() {
                         append("Upstream contributions: ")
                     }
                     append(
-                        "${openSource.size} merged PRs to career-ops (public OSS, 60k+ stars) — " +
+                        "$UPSTREAM_MERGED_PRS merged PRs to career-ops (public OSS, 60k+ stars), including " +
                             openSource.joinToString("; ") { it.title.replace(CommitPrefix, "") } +
-                            ".",
+                            ". Also contributing to openMF/Mifos: $MIFOS_MERGED_PRS merged in its Kotlin Multiplatform " +
+                            "project template, plus further work in review in its passcode library.",
                     )
                 },
             style = cvType.bodySmall.copy(color = colors.onBackground),

@@ -28,8 +28,8 @@ val profile =
         // unemployment or not intending to serve notice. Location and remote preference are the parts a
         // recruiter can act on. profile.ts carries the same decision and the same reasoning.
         availability = "Open to remote (worldwide / India) and hybrid in Pune / Bengaluru",
-        intro = """5+ years building production Android. I own the platform behind a ~964k-LOC financial SaaS app serving 50,000+ monthly users. I joined it with zero Kotlin in the codebase. ~87% of the UI layer is Compose today. Location accuracy, crash-free sessions, architecture a team can move fast in.""",
-        summary = """Senior Android Engineer, 5+ years in Kotlin. Technical owner and Product Owner of a ~964k-LOC, 50,000+ MAU financial SaaS app, inherited as Java with no Kotlin in it and now ~87% Jetpack Compose across the UI layer. Clean Architecture with MVVM/MVI, Coroutines and Flow, Hilt, Room. Hard-systems depth where it counts: staged dead-reckoning location with Kalman smoothing (GPS accuracy 50% to 95%), VAPT-grade on-device security (Android Keystore, SSL pinning), and an 85% production crash reduction at 22,000+ DAU won on the concurrency model, not defensive catches.""",
+        intro = """5+ years building production Android. I owned the platform behind a ~964k-LOC financial SaaS app serving 50,000+ monthly users. I joined it with zero Kotlin in the codebase. I took the UI layer to ~87% Compose. Location accuracy, crash-free sessions, architecture a team can move fast in. Beyond mobile, I lead engineering at Neev Technologies and run a multi-CLI agent harness.""",
+        summary = """Senior Android Engineer, 5+ years in Kotlin. I owned the Android platform behind a 964k LOC financial SaaS app as both its technical owner and its Product Owner, from sprint planning and requirements through release and the crash dashboard the next morning. I inherited it as Java with no Kotlin in it and rebuilt it on Clean Architecture with MVVM and MVI, immutable UiState over Coroutines and Flow, Hilt, Room and Retrofit. The depth is in the hard systems and in performance at scale: staged dead reckoning with Kalman smoothing on the GPS pipeline, Android Keystore encryption and SSL pinning that carried the app through VAPT, and a crash reduction that came off the concurrency model rather than defensive catches. Before that, three years owning Android on a white label mobility super app. I build Kotlin Multiplatform in the open through three products, Doori, PaymentsLab-KMP and Gaddi, across Android, iOS, watchOS, Wear OS and Desktop. Beyond mobile, I am Founding Engineer and Tech Lead at Neev Technologies, where I wrote the AI assistant layer of an ERPNext and Frappe platform, and I built a private agent harness (484 merged PRs in about five months, three AI coding CLIs). The systems feed each other: the KMP toolkit came out of production Android work, and the harness runs the agent layer at Neev.""",
     )
 
 val education =
@@ -70,18 +70,19 @@ val languages = listOf("Kotlin", "Java", "Dart", "C++")
 val experience =
     listOf(
         Experience(
-            company = "Neev Consulting",
-            role = "Consulting Engineer, Platform & AI",
+            company = "Neev Technologies",
+            role = "Founding Engineer, Tech Lead",
             period = "April 2026 - Present",
             points =
                 listOf(
                     ExperiencePoint(
-                        label = "Agentic ERP",
-                        text = """Authored the LLM assistant layer of an ERPNext/Frappe consulting ERP: business-context resolution, capability discovery, and an AI capability gate that defaults OFF with a test proving it. Models client → project → PO → milestone → GST invoice → payment end to end.""",
+                        text = """Tech lead of ERP systems for project based firms, built on one ERPNext and Frappe platform forked per client. The first client went live on 2 December 2026. Wrote 502 of the 857 merged PRs across six repositories. Wrote the AI assistant layer: business context resolution, a capability registry and role gating, where every capability ships off by default with a test that proves it.""",
                     ),
                     ExperiencePoint(
-                        label = "Platform",
-                        text = """Python/Frappe on MariaDB and Docker Compose, with a LibreChat deployment and MCP tool wiring (Atlassian, Playwright). Delivered under Jira with PR review across four repositories.""",
+                        text = """Designed the delivery platform and its client forks: a 60 doctype vertical for an environmental engineering contractor (RFQs, bills of quantities, award, milestones, retention), a quotation demo for an equipment supplier, and Neev's own instance through to GST invoice and payment. Python, Frappe, MariaDB, React 19, Docker Compose, LibreChat with five MCP integrations.""",
+                    ),
+                    ExperiencePoint(
+                        text = """Built the guard rails for coding agents on client code: a gate that keeps client amounts, names and contacts out of the repo, core edit guards, a plan gate and a release register. Most code volume comes from agents inside the harness I built.""",
                     ),
                 ),
         ),
@@ -398,34 +399,40 @@ val sharedFoundation =
             ),
     )
 
-/** Merged PRs to career-ops, a public OSS project (⭐60k+). */
+/** Merged PRs to career-ops-hq/career-ops as `gh pr list` reports them (all of them, not just the curated rows below). */
+const val UPSTREAM_MERGED_PRS = 34
+
+/** Merged PRs to openMF (Mifos), a separate upstream, cited by org. */
+const val MIFOS_MERGED_PRS = 2
+
+/** Curated merged PRs to career-ops, a public OSS project (60k+ stars). */
 val openSource =
     listOf(
         Contribution(
-            "santifer/career-ops",
+            "career-ops-hq/career-ops",
             "feat(agent-inbox): queue requests for the next session",
-            "https://github.com/santifer/career-ops/pull/1472",
+            "https://github.com/career-ops-hq/career-ops/pull/1472",
             "merged",
             "2026-07-03",
         ),
         Contribution(
-            "santifer/career-ops",
+            "career-ops-hq/career-ops",
             "fix(dashboard): rewrite only the Status cell on status update",
-            "https://github.com/santifer/career-ops/pull/1186",
+            "https://github.com/career-ops-hq/career-ops/pull/1186",
             "merged",
             "2026-06-23",
         ),
         Contribution(
-            "santifer/career-ops",
+            "career-ops-hq/career-ops",
             "feat(providers): add Breezy HR provider",
-            "https://github.com/santifer/career-ops/pull/1185",
+            "https://github.com/career-ops-hq/career-ops/pull/1185",
             "merged",
             "2026-06-23",
         ),
         Contribution(
-            "santifer/career-ops",
+            "career-ops-hq/career-ops",
             "feat(providers): add BambooHR provider",
-            "https://github.com/santifer/career-ops/pull/1141",
+            "https://github.com/career-ops-hq/career-ops/pull/1141",
             "merged",
             "2026-06-20",
         ),
