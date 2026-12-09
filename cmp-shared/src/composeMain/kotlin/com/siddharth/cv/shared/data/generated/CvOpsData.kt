@@ -42,7 +42,7 @@ val opsPerimeter: List<PerimeterEntry> = listOf(
     ),
     PerimeterEntry(
         file = "chess.ts",
-        generatedAt = "2026-11-20",
+        generatedAt = "2026-12-09",
         slaDays = 21,
         generator = "npm run gen:chess",
     ),
@@ -144,7 +144,7 @@ val opsLeverage: List<LeverageEntry> = listOf(
         modules = 20,
         repos = listOf("Candidai", "Doori", "PaymentsLab-KMP"),
     ),
-    LeverageEntry(id = "shared.android.library", modules = 12, repos = listOf("kmp-toolkit")),
+    LeverageEntry(id = "shared.android.library", modules = 14, repos = listOf("kmp-toolkit")),
     LeverageEntry(
         id = "shared.kmp.compose",
         modules = 9,
@@ -175,19 +175,19 @@ val opsDrift: List<DriftEntry> = listOf(
     DriftEntry(
         repo = "Doori",
         upstream = "kmp-build-logic",
-        pin = "1ccb6bc",
+        pin = "5231437",
         behind = null,
         pinnedAt = null,
     ),
-    DriftEntry(repo = "Doori", upstream = "kmp-toolkit", pin = "d4d0222", behind = null, pinnedAt = null),
+    DriftEntry(repo = "Doori", upstream = "kmp-toolkit", pin = "23507a9", behind = null, pinnedAt = null),
     DriftEntry(
         repo = "Gaddi",
         upstream = "kmp-build-logic",
-        pin = "1ccb6bc",
+        pin = "5231437",
         behind = null,
         pinnedAt = null,
     ),
-    DriftEntry(repo = "Gaddi", upstream = "kmp-toolkit", pin = "d4d0222", behind = null, pinnedAt = null),
+    DriftEntry(repo = "Gaddi", upstream = "kmp-toolkit", pin = "23507a9", behind = null, pinnedAt = null),
     DriftEntry(
         repo = "PaymentsLab-KMP",
         upstream = "kmp-build-logic",
@@ -206,15 +206,15 @@ val opsDrift: List<DriftEntry> = listOf(
         repo = "kmp-app-template",
         upstream = "kmp-build-logic",
         pin = "5231437",
-        behind = 0,
-        pinnedAt = "2026-12-09",
+        behind = null,
+        pinnedAt = null,
     ),
     DriftEntry(
         repo = "kmp-app-template",
         upstream = "kmp-toolkit",
         pin = "23507a9",
-        behind = 0,
-        pinnedAt = "2026-12-09",
+        behind = null,
+        pinnedAt = null,
     ),
 )
 
