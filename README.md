@@ -74,3 +74,7 @@ The design system is `CvTheme` and `CvComponents.kt` in `cmp-shared`. It deliber
 
 - [docs/port-notes.md](docs/port-notes.md): what ported with no loss, what degraded, what was dropped on purpose and why, two cost estimates I got wrong, and the bundle-size numbers. It is dated, and its header lists what has gone stale.
 - [docs/DECISIONS.md](docs/DECISIONS.md): settled choices, one line each.
+
+## License
+
+The code is MIT. The content is all rights reserved: the CV text and resume, photographs, project write-ups and my personal branding. `LICENSE` has the exact split and the paths each half covers.
