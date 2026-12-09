@@ -51,7 +51,7 @@ grep -E '^(kotlin|compose-multiplatform|agp|ktor|coil) =' gradle/libs.versions.t
 grep -o 'gradle-[0-9.a-z-]*-bin' gradle/wrapper/gradle-wrapper.properties
 ```
 
-Today that prints Kotlin 2.5.0, Compose Multiplatform 1.13.0, AGP 9.6.0-alpha08, Ktor 3.6.2, Coil 3.6.3 and Gradle 9.9.0-rc-1, with `compileSdk` 37 and `minSdk` 26.
+Today that prints Kotlin 2.5.0, Compose Multiplatform 1.13.0, AGP 9.6.0-alpha08, Ktor 3.6.2, Coil 3.7.0 and Gradle 9.9.3, with `compileSdk` 37 and `minSdk` 26.
 
 Dependencies beyond Compose itself are coroutines, kotlinx-serialization, Ktor's client and Coil. There is no navigation library, no DI framework, no diagram library and no markdown parser. Routing, the Mermaid layout, the SkSL background shader, the SSE reader behind the chat and the chat's markdown are written on Compose and Ktor primitives.
 
