@@ -456,7 +456,7 @@ val chess: ChessStats = ChessStats(
 
 /** The second pass: how the game was found, which time control, how it ended, and when the opening book ran out. Win rates and shares here are PERCENTAGES, unlike chess.thesis. */
 val chessDeep: ChessDeep = ChessDeep(
-    generatedAt = "2026-11-20T16:13:59.910Z",
+    generatedAt = "2026-12-09T14:53:43.265Z",
     lastSeenOnLichess = "2026-09-07",
     sampleSize = 14119,
     bySource = listOf(
