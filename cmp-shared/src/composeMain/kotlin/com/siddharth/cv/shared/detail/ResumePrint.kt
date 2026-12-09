@@ -1,5 +1,7 @@
 package com.siddharth.cv.shared.detail
 
+import com.siddharth.cv.shared.data.MIFOS_MERGED_PRS
+import com.siddharth.cv.shared.data.UPSTREAM_MERGED_PRS
 import com.siddharth.cv.shared.data.competencies
 import com.siddharth.cv.shared.data.education
 import com.siddharth.cv.shared.data.experience
@@ -163,13 +165,15 @@ private fun StringBuilder.projectEntries() {
         append("${p.tagline} ${p.highlights.firstOrNull().orEmpty()}".trim().esc())
         append("</p>\n</div>\n")
     }
-    // Generated from the same `openSource` list the homepage renders, so the count and the
-    // titles can never drift from the real merged-PR set.
+    // Titles come from the curated `openSource` list the homepage renders; the count is the upstream
+    // total (UPSTREAM_MERGED_PRS), because the list is a subset and its length is not that number.
     append("<p class=\"tight oss\"><strong>Upstream contributions:</strong> ")
     append(
         (
-            "${openSource.size} merged PRs to career-ops (public OSS, 60k+ stars) — " +
-                openSource.joinToString("; ") { it.title.replace(CommitPrefix, "") } + "."
+            "$UPSTREAM_MERGED_PRS merged PRs to career-ops (public OSS, 60k+ stars), including " +
+                openSource.joinToString("; ") { it.title.replace(CommitPrefix, "") } + ". " +
+                "Also contributing to openMF/Mifos: $MIFOS_MERGED_PRS merged in its Kotlin Multiplatform " +
+                "project template, plus further work in review in its passcode library."
         ).esc(),
     )
     append("</p>\n")

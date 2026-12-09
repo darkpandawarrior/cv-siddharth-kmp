@@ -17,6 +17,8 @@ Measured against the React repo (`cv-siddharth`) on 2026-11-06.
 | Fixed-path routes | 18 | `staticRoutes` in `Nav.kt` |
 | Not ported | 6 | `/blueprint`, `/globe`, `/lanes`, `/playground`, `/pulse`, `/time-machine` |
 
+The prerenderer writes 33 pages, one per URL: the 18 fixed paths (/, /resume, /terminal, /lab, /forge, /compose, /hire, /shipped, /weeb, /ops, /loopdown, /ink, /canon, /making, /chess, /map, /excelsior and /anthology), 6 project detail pages and the 9 pieces under /read. That is all 33 routes in the sitemap and the same 33 URLs `SelfCheckTest` walks. I counted it by adding the three lists (18 + 6 + 9) and the test asserts it against `prerenderRoutes`, so this paragraph cannot drift quietly.
+
 Two of the six are walls rather than backlog. `/blueprint` is tldraw plus three.js, and Compose paints into a single canvas, so a DOM or WebGL widget can only be laid over it, never inside it. `/pulse` reads a shared counter from `@playhtml/react`, which has no Kotlin client. I have not written up the other four here yet.
 
 Android and iOS only compile. I have not launched either one on a device or simulator, so anything that depends on them (the shader fallback on Android, `PrintManager`, iOS printing) is reasoned from source, not observed. The home page, project pages, terminal and the first routes were checked in a real browser in the earlier passes, and so was the desktop build, which found a stale window title and a stale colour palette that no green build had caught. The thirteen routes added later (/hire, /shipped, /weeb, /ops, /loopdown, /ink, /anthology, /canon, /making, /read, /excelsior, /chess, /map) compile and prerender but, per the port notes, had not been opened in a browser.
@@ -49,7 +51,7 @@ grep -E '^(kotlin|compose-multiplatform|agp|ktor|coil) =' gradle/libs.versions.t
 grep -o 'gradle-[0-9.a-z-]*-bin' gradle/wrapper/gradle-wrapper.properties
 ```
 
-Today that prints Kotlin 2.5.0-Beta2, Compose Multiplatform 1.13.0-beta02, AGP 9.6.0-alpha03, Ktor 3.6.0, Coil 3.6.3 and Gradle 9.9.0-rc-1, with `compileSdk` 37 and `minSdk` 26.
+Today that prints Kotlin 2.5.0, Compose Multiplatform 1.13.0, AGP 9.6.0-alpha08, Ktor 3.6.2, Coil 3.7.0 and Gradle 9.9.3, with `compileSdk` 37 and `minSdk` 26.
 
 Dependencies beyond Compose itself are coroutines, kotlinx-serialization, Ktor's client and Coil. There is no navigation library, no DI framework, no diagram library and no markdown parser. Routing, the Mermaid layout, the SkSL background shader, the SSE reader behind the chat and the chat's markdown are written on Compose and Ktor primitives.
 
@@ -72,3 +74,7 @@ The design system is `CvTheme` and `CvComponents.kt` in `cmp-shared`. It deliber
 
 - [docs/port-notes.md](docs/port-notes.md): what ported with no loss, what degraded, what was dropped on purpose and why, two cost estimates I got wrong, and the bundle-size numbers. It is dated, and its header lists what has gone stale.
 - [docs/DECISIONS.md](docs/DECISIONS.md): settled choices, one line each.
+
+## License
+
+The code is MIT. The content is all rights reserved: the CV text and resume, photographs, project write-ups and my personal branding. `LICENSE` has the exact split and the paths each half covers.

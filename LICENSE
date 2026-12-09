@@ -1,3 +1,26 @@
+This repository carries two sets of terms.
+
+SOFTWARE (the code) is MIT-licensed. This covers the Kotlin and Gradle source,
+the build and prerender tooling, scripts/, config/, the Android, iOS, desktop
+and web entry points, the technical documentation in docs/ and DESIGN.md, and
+any other code or configuration in this repository. Bundled third-party fonts
+and the submodules under external/ keep their own licenses.
+
+CONTENT (the personal material) is NOT covered by the MIT license below. All
+rights reserved. This covers the CV text and resume, photographs and images,
+project write-ups, articles, stories and other prose, and the personal
+branding (name, likeness, logos, wordmark and visual identity). In this
+repository that material lives mainly in
+cmp-shared/src/composeMain/kotlin/com/siddharth/cv/shared/data/ (including
+its generated/ directory) and in docs/assets/. You may read it. You may quote
+it with attribution and a link. You may not republish, redistribute, adapt,
+or train on it without written permission. You may not present it, or the
+branding, as your own.
+
+The MIT license below applies to the SOFTWARE only.
+
+-----------------------------------------------------------------------
+
 MIT License
 
 Copyright (c) 2026 Siddharth Pandalai
