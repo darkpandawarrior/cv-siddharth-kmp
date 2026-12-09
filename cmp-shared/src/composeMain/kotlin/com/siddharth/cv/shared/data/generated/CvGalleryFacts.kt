@@ -187,6 +187,21 @@ val projectGalleries: List<ProjectGallery> = listOf(
         ),
     ),
     ProjectGallery(
+        slug = "outbox-demo",
+        urls = listOf(
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/chaos_sync_screen.png",
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/conflict_screen.png",
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/desktop_today_screen.png",
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/duplicate_replay_screen.png",
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/ios_today_screen.png",
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/ios_two_people_screen.png",
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/offline_saved_screen.png",
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/recount_screen.png",
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/sync_activity_screen.png",
+            "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/today_screen.png",
+        ),
+    ),
+    ProjectGallery(
         slug = "paymentslab-kmp",
         urls = listOf(
             "https://darkpandawarrior.github.io/cv/projects/paymentslab-kmp/screenshots/activity_flow.gif",
