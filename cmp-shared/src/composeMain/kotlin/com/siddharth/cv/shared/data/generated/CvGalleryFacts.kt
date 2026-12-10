@@ -187,6 +187,37 @@ val projectGalleries: List<ProjectGallery> = listOf(
         ),
     ),
     ProjectGallery(
+        slug = "github-repo-finder",
+        urls = listOf(
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/compare_light.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/desktop_discover_light.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/desktop_repo_dark.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/desktop_trove_dark.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/desktop_trove_light.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/discover_dark.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/discover_light.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/discover_offline_light.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/hero.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/repo_kept_dark.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/repo_kept_light.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/repo_offline_light.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/trove_dark.png",
+            "https://darkpandawarrior.github.io/cv/projects/github-repo-finder/screenshots/trove_light.png",
+        ),
+    ),
+    ProjectGallery(
+        slug = "kmp-family",
+        urls = listOf(
+            "https://darkpandawarrior.github.io/cv/projects/kmp-family/screenshots/field_ops_01_today.png",
+            "https://darkpandawarrior.github.io/cv/projects/kmp-family/screenshots/field_ops_02_offline_saved.png",
+            "https://darkpandawarrior.github.io/cv/projects/kmp-family/screenshots/field_ops_05_sync_activity.png",
+            "https://darkpandawarrior.github.io/cv/projects/kmp-family/screenshots/field_ops_06_conflict.png",
+            "https://darkpandawarrior.github.io/cv/projects/kmp-family/screenshots/field_ops_09_tablet_two_pane.png",
+            "https://darkpandawarrior.github.io/cv/projects/kmp-family/screenshots/field_ops_12_recount.png",
+            "https://darkpandawarrior.github.io/cv/projects/kmp-family/screenshots/field_ops_16_chaos_sync.png",
+        ),
+    ),
+    ProjectGallery(
         slug = "outbox-demo",
         urls = listOf(
             "https://darkpandawarrior.github.io/cv/projects/outbox-demo/screenshots/chaos_sync_screen.png",
