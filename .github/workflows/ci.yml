@@ -13,7 +13,7 @@ jobs:
   build:
     # macOS: cmp-shared's iOS/watchOS Kotlin/Native targets need Xcode toolchains a Linux runner
     # doesn't have.
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v7
         with:
