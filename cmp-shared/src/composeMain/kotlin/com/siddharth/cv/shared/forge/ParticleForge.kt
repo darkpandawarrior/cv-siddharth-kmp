@@ -31,7 +31,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
-import com.siddharth.cv.shared.theme.LocalReducedMotion
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.cv.shared.theme.cvColors
 import kotlin.math.abs
 import kotlin.math.min

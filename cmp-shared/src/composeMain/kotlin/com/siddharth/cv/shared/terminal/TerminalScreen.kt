@@ -61,7 +61,7 @@ import com.siddharth.cv.shared.Route
 import com.siddharth.cv.shared.theme.CvColors
 import com.siddharth.cv.shared.theme.CvMotion
 import com.siddharth.cv.shared.theme.GhostButton
-import com.siddharth.cv.shared.theme.LocalReducedMotion
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
 import com.siddharth.cv.shared.theme.rememberInfiniteFloat

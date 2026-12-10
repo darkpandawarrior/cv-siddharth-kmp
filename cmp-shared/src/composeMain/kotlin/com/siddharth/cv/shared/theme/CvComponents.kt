@@ -1,5 +1,6 @@
 package com.siddharth.cv.shared.theme
 
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateDpAsState

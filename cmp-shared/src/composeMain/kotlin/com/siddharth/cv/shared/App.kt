@@ -82,7 +82,7 @@ import com.siddharth.cv.shared.theme.CvTheme
 import com.siddharth.cv.shared.theme.ShaderOrGradientBackground
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
-import com.siddharth.cv.shared.theme.rememberSystemReducedMotion
+import com.siddharth.kmp.designsystem.systemReducedMotion
 import com.siddharth.cv.shared.weeb.WeebScreen
 import com.siddharth.cv.shared.writing.InkScreen
 import com.siddharth.cv.shared.writing.LoopdownScreen
@@ -129,7 +129,7 @@ fun App(
     // The chord is caught on a focusable root wrapping the whole app. onPreviewKeyEvent sees the
     // event BEFORE any focused child, which is the point: the terminal and the chat composer are
     // both text fields that would otherwise swallow ⌘K as ordinary input.
-    CvTheme(reducedMotion = rememberSystemReducedMotion()) {
+    CvTheme(reducedMotion = systemReducedMotion()) {
         CompositionLocalProvider(LocalNav provides nav) {
             Box(
                 Modifier

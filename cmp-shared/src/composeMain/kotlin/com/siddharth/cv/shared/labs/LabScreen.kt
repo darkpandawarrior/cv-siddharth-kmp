@@ -66,7 +66,7 @@ import com.siddharth.cv.shared.format.grouped
 import com.siddharth.cv.shared.theme.CvContentMaxWidth
 import com.siddharth.cv.shared.theme.CvDarkColors
 import com.siddharth.cv.shared.theme.CvGutter
-import com.siddharth.cv.shared.theme.LocalReducedMotion
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.cv.shared.theme.MonoMeta
 import com.siddharth.cv.shared.theme.SectionEyebrow
 import com.siddharth.cv.shared.theme.SectionHeading

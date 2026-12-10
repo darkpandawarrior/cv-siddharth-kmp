@@ -75,7 +75,7 @@ import com.siddharth.cv.shared.theme.CvGutter
 import com.siddharth.cv.shared.theme.CvSectionGap
 import com.siddharth.cv.shared.theme.CvTheme
 import com.siddharth.cv.shared.theme.GhostButton
-import com.siddharth.cv.shared.theme.LocalReducedMotion
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.cv.shared.theme.MonoMeta
 import com.siddharth.cv.shared.theme.Reveal
 import com.siddharth.cv.shared.theme.SectionEyebrow

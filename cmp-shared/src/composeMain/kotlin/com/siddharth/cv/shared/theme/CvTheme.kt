@@ -1,5 +1,6 @@
 package com.siddharth.cv.shared.theme
 
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.Immutable
@@ -125,8 +126,6 @@ val LocalCvColors: ProvidableCompositionLocal<CvColors> = staticCompositionLocal
  */
 val LocalCvType: ProvidableCompositionLocal<CvTypography> =
     compositionLocalOf { error("CvTypography not provided — wrap the tree in CvTheme { }") }
-
-val LocalReducedMotion: ProvidableCompositionLocal<Boolean> = staticCompositionLocalOf { false }
 
 val cvColors: CvColors
     @Composable @ReadOnlyComposable

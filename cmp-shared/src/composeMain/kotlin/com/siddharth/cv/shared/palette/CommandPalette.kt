@@ -58,7 +58,7 @@ import com.siddharth.cv.shared.data.generated.printedPieces
 import com.siddharth.cv.shared.data.projects
 import com.siddharth.cv.shared.home.homeSections
 import com.siddharth.cv.shared.staticRoutes
-import com.siddharth.cv.shared.theme.LocalReducedMotion
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.cv.shared.theme.MonoMeta
 import com.siddharth.cv.shared.theme.Reveal
 import com.siddharth.cv.shared.theme.cvColors

@@ -1,5 +1,6 @@
 package com.siddharth.cv.shared.theme
 
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.Easing
 import androidx.compose.animation.core.LinearEasing
