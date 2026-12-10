@@ -4,12 +4,16 @@ on:
   push:
     branches: [main]
   pull_request:
+    paths-ignore: ['**.md', 'docs/**', 'LICENSE']
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
+  ci-guards:
+    uses: darkpandawarrior/kmp-build-logic/.github/workflows/ci-guards.yml@main
+
   build:
     # macOS: cmp-shared's iOS/watchOS Kotlin/Native targets need Xcode toolchains a Linux runner
     # doesn't have.
