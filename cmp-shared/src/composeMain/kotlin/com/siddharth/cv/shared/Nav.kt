@@ -255,7 +255,7 @@ class CvNavState {
  * target and can't drift from [Route] itself. Pure string work — no browser API — so this stays
  * legal in composeMain. The web shell owns the actual `history.pushState` call.
  *
- * Paths mirror the React site exactly, so a link that works on cv-siddharth.vercel.app works here.
+ * Paths mirror the React site exactly, so a link that works on siddharth-pandalai.vercel.app works here.
  */
 // Detekt counts one point of cyclomatic complexity per `when` branch, so every exhaustive route
 // table in this build now scores above its threshold of 20 purely for having twenty routes. The
@@ -526,7 +526,7 @@ internal fun navSelfCheck() {
     // The second free-text route. Same trailing-slash and query handling as /project, and one
     // difference worth pinning: an unknown slug is a Read, not a Home. ReadScreen's own 404 names
     // the corpus this build carries and offers the live site, which is a better answer for a slug
-    // that really does exist on cv-siddharth.vercel.app than a silent bounce to the front page.
+    // that really does exist on siddharth-pandalai.vercel.app than a silent bounce to the front page.
     check(routeFromPath("/read/deadline/") == Route.Read("deadline")) { "trailing slash" }
     check(routeFromPath("/read/deadline?utm=x") == Route.Read("deadline")) { "query stripped" }
     check(routeOrNull("/read/nonsense") == Route.Read("nonsense")) { "an unknown slug reaches the reader's 404" }

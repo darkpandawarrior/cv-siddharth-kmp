@@ -153,8 +153,8 @@ val storyMapNodes: List<StoryMapNode> = listOf(
     ),
     StoryMapNode(
         id = "github-repo-finder",
-        label = "GithubRepoFinder",
-        sub = "early app",
+        label = "Trove",
+        sub = "KMP app",
         x = 0.4612,
         y = 0.6775,
         r = 10.0,
