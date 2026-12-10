@@ -35,6 +35,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlinx.coroutines.delay
 
 /**

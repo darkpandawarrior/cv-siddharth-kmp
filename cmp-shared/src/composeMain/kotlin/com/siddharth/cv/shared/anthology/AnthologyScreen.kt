@@ -75,7 +75,6 @@ import com.siddharth.cv.shared.theme.CvGutter
 import com.siddharth.cv.shared.theme.CvSectionGap
 import com.siddharth.cv.shared.theme.CvTheme
 import com.siddharth.cv.shared.theme.GhostButton
-import com.siddharth.cv.shared.theme.LocalReducedMotion
 import com.siddharth.cv.shared.theme.MonoMeta
 import com.siddharth.cv.shared.theme.Reveal
 import com.siddharth.cv.shared.theme.SectionEyebrow
@@ -85,6 +84,7 @@ import com.siddharth.cv.shared.theme.cvColor
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
 import com.siddharth.cv.shared.theme.tiltOnHover
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlin.math.PI
 import kotlin.math.acos
 import kotlin.math.cos

@@ -58,12 +58,12 @@ import com.siddharth.cv.shared.data.generated.printedPieces
 import com.siddharth.cv.shared.data.projects
 import com.siddharth.cv.shared.home.homeSections
 import com.siddharth.cv.shared.staticRoutes
-import com.siddharth.cv.shared.theme.LocalReducedMotion
 import com.siddharth.cv.shared.theme.MonoMeta
 import com.siddharth.cv.shared.theme.Reveal
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
 import com.siddharth.cv.shared.toPath
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 
 /**
  * One row of the palette. Deliberately carries an [id] and NOT a lambda.

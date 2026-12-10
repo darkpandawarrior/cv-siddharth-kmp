@@ -115,6 +115,9 @@ kotlin {
                     // FitCheckScreen.kt's JD analyzer only — see settings.gradle.kts for why the
                     // ordinary chat client (ChatClient.kt) deliberately does not use this provider.
                     implementation("com.siddharth.kmp:llm-chat:1.0.0")
+                    // LocalReducedMotion + systemReducedMotion(): the toolkit owns the one copy; this app's
+                    // own local and its four per-platform actuals are gone.
+                    implementation("com.siddharth.kmp:designsystem:1.0.0")
                 }
             }
         // Skiko-backed targets. `org.jetbrains.skia.*` (RuntimeEffect / RuntimeShaderBuilder —
