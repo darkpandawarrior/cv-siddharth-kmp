@@ -1,6 +1,5 @@
 package com.siddharth.cv.shared.theme
 
-import com.siddharth.kmp.designsystem.LocalReducedMotion
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateDpAsState
@@ -71,6 +70,7 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.cos

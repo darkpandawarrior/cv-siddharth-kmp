@@ -71,7 +71,6 @@ import com.siddharth.cv.shared.theme.CvContentMaxWidth
 import com.siddharth.cv.shared.theme.CvGutter
 import com.siddharth.cv.shared.theme.CvSectionGap
 import com.siddharth.cv.shared.theme.GhostButton
-import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.cv.shared.theme.MonoMeta
 import com.siddharth.cv.shared.theme.PrimaryButton
 import com.siddharth.cv.shared.theme.Reveal
@@ -81,6 +80,7 @@ import com.siddharth.cv.shared.theme.TagChip
 import com.siddharth.cv.shared.theme.cvColor
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlin.math.sqrt
 
 /**

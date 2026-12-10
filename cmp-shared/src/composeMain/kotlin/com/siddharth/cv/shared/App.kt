@@ -82,10 +82,10 @@ import com.siddharth.cv.shared.theme.CvTheme
 import com.siddharth.cv.shared.theme.ShaderOrGradientBackground
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
-import com.siddharth.kmp.designsystem.systemReducedMotion
 import com.siddharth.cv.shared.weeb.WeebScreen
 import com.siddharth.cv.shared.writing.InkScreen
 import com.siddharth.cv.shared.writing.LoopdownScreen
+import com.siddharth.kmp.designsystem.systemReducedMotion
 
 /**
  * The single Compose entry point every platform renders. Android's MainActivity, the desktop `main`,

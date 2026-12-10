@@ -74,12 +74,12 @@ import com.siddharth.cv.shared.staticRoutes
 import com.siddharth.cv.shared.theme.CvCard
 import com.siddharth.cv.shared.theme.CvMotion
 import com.siddharth.cv.shared.theme.GhostButton
-import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.cv.shared.theme.PrimaryButton
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
 import com.siddharth.cv.shared.theme.rememberInfiniteFloat
 import com.siddharth.cv.shared.toPath
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.catch

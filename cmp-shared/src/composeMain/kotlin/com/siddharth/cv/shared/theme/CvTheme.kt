@@ -1,6 +1,5 @@
 package com.siddharth.cv.shared.theme
 
-import com.siddharth.kmp.designsystem.LocalReducedMotion
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.Immutable
@@ -25,6 +24,7 @@ import com.siddharth.cv.shared.resources.space_grotesk_bold
 import com.siddharth.cv.shared.resources.space_grotesk_medium
 import com.siddharth.cv.shared.resources.space_grotesk_regular
 import com.siddharth.cv.shared.resources.space_grotesk_semibold
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import org.jetbrains.compose.resources.Font
 
 /**

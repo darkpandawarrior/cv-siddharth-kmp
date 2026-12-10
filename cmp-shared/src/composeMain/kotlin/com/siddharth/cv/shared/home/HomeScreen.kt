@@ -56,7 +56,6 @@ import com.siddharth.cv.shared.theme.CvMotion
 import com.siddharth.cv.shared.theme.CvSectionGap
 import com.siddharth.cv.shared.theme.GhostButton
 import com.siddharth.cv.shared.theme.HeroShimmerText
-import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.cv.shared.theme.MonoMeta
 import com.siddharth.cv.shared.theme.PrimaryButton
 import com.siddharth.cv.shared.theme.Reveal
@@ -67,6 +66,7 @@ import com.siddharth.cv.shared.theme.cvType
 import com.siddharth.cv.shared.theme.glow
 import com.siddharth.cv.shared.theme.rememberInfiniteFloat
 import com.siddharth.cv.shared.theme.tiltOnHover
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlinx.coroutines.delay
 
 /**
