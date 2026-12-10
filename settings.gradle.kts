@@ -68,6 +68,7 @@ includeBuild("external/kmp-toolkit") {
         substitute(module("com.siddharth.kmp:network")).using(project(":network"))
         substitute(module("com.siddharth.kmp:result")).using(project(":result"))
         substitute(module("com.siddharth.kmp:llm-chat")).using(project(":llm-chat"))
+        substitute(module("com.siddharth.kmp:designsystem")).using(project(":designsystem"))
     }
 }
 

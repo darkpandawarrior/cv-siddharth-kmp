@@ -45,9 +45,9 @@ import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.siddharth.cv.shared.theme.CvMotion
-import com.siddharth.cv.shared.theme.LocalReducedMotion
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlin.math.abs
 
 /**

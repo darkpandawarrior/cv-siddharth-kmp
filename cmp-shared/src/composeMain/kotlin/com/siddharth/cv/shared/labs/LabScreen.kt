@@ -66,7 +66,6 @@ import com.siddharth.cv.shared.format.grouped
 import com.siddharth.cv.shared.theme.CvContentMaxWidth
 import com.siddharth.cv.shared.theme.CvDarkColors
 import com.siddharth.cv.shared.theme.CvGutter
-import com.siddharth.cv.shared.theme.LocalReducedMotion
 import com.siddharth.cv.shared.theme.MonoMeta
 import com.siddharth.cv.shared.theme.SectionEyebrow
 import com.siddharth.cv.shared.theme.SectionHeading
@@ -74,6 +73,7 @@ import com.siddharth.cv.shared.theme.TagChip
 import com.siddharth.cv.shared.theme.cvColor
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.min
