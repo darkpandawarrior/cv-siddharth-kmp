@@ -44,7 +44,6 @@ import com.siddharth.cv.shared.theme.CvDarkColors
 import com.siddharth.cv.shared.theme.CvMotion
 import com.siddharth.cv.shared.theme.CvTheme
 import com.siddharth.cv.shared.theme.GhostButton
-import com.siddharth.cv.shared.theme.LocalReducedMotion
 import com.siddharth.cv.shared.theme.MetricGauge
 import com.siddharth.cv.shared.theme.MonoMeta
 import com.siddharth.cv.shared.theme.PrimaryButton
@@ -57,6 +56,7 @@ import com.siddharth.cv.shared.theme.cvColor
 import com.siddharth.cv.shared.theme.cvColors
 import com.siddharth.cv.shared.theme.cvType
 import com.siddharth.cv.shared.theme.glow
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.pow

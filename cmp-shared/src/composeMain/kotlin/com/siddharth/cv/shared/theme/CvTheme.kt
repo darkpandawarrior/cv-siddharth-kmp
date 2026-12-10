@@ -24,6 +24,7 @@ import com.siddharth.cv.shared.resources.space_grotesk_bold
 import com.siddharth.cv.shared.resources.space_grotesk_medium
 import com.siddharth.cv.shared.resources.space_grotesk_regular
 import com.siddharth.cv.shared.resources.space_grotesk_semibold
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import org.jetbrains.compose.resources.Font
 
 /**
@@ -125,8 +126,6 @@ val LocalCvColors: ProvidableCompositionLocal<CvColors> = staticCompositionLocal
  */
 val LocalCvType: ProvidableCompositionLocal<CvTypography> =
     compositionLocalOf { error("CvTypography not provided — wrap the tree in CvTheme { }") }
-
-val LocalReducedMotion: ProvidableCompositionLocal<Boolean> = staticCompositionLocalOf { false }
 
 val cvColors: CvColors
     @Composable @ReadOnlyComposable
