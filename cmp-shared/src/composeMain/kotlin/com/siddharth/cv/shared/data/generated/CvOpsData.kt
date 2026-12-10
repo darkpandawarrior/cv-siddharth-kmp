@@ -60,7 +60,7 @@ val opsPerimeter: List<PerimeterEntry> = listOf(
     ),
     PerimeterEntry(
         file = "kmpGraph.ts",
-        generatedAt = "2026-12-09",
+        generatedAt = "2026-12-10",
         slaDays = 45,
         generator = "npm run gen:stats",
     ),
@@ -78,7 +78,7 @@ val opsPerimeter: List<PerimeterEntry> = listOf(
     ),
     PerimeterEntry(
         file = "projectStats.ts",
-        generatedAt = "2026-11-17",
+        generatedAt = "2026-12-10",
         slaDays = 21,
         generator = "npm run gen:stats",
     ),
@@ -218,4 +218,4 @@ val opsDrift: List<DriftEntry> = listOf(
     ),
 )
 
-val opsGeneratedAt: String = "2026-12-09"
+val opsGeneratedAt: String = "2026-12-10"
