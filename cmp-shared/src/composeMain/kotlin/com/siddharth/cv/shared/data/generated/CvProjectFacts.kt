@@ -43,7 +43,7 @@ val projectFacts: ProjectFacts = ProjectFacts(
     paymentGateways = 70,
     gaddiModules = 15,
     careerOpsProviders = 167,
-    toolkitModules = 46,
+    toolkitModules = 52,
     toolkitProviderModules = 20,
     conventionPlugins = 18,
 )
