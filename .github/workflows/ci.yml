@@ -4,7 +4,6 @@ on:
   push:
     branches: [main]
   pull_request:
-    paths-ignore: ['**.md', 'docs/**', 'LICENSE']
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -18,6 +17,10 @@ jobs:
   # targets cannot compile on a Linux host, so they are skipped here (ignoreDisabledTargets is already
   # set in gradle.properties) and the `ios` job below is what proves they compile.
   build:
+    needs: changes
+    # Fail-safe: if the filter job itself fails, run the heavy job rather than skip it. A job skipped by `if`
+    # reports Skipped (counts as success for a required check); a workflow-level paths filter would not report at all.
+    if: ${{ !cancelled() && (github.event_name == 'push' || needs.changes.result != 'success' || needs.changes.outputs.code == 'true') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -42,10 +45,21 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       ios: ${{ steps.filter.outputs.ios }}
+      code: ${{ steps.code.outputs.code }}
     steps:
       # paths-filter reads the PR file list from the API, but on push it diffs local git history, so it
       # needs a checkout there ("fatal: not a git repository" otherwise, and ios would be skipped on main).
       - uses: actions/checkout@v7
+      - uses: dorny/paths-filter@v4
+        id: code
+        with:
+          predicate-quantifier: every
+          filters: |
+                  code:
+                    - '**'
+                    - '!**.md'
+                    - '!docs/**'
+                    - '!LICENSE'
       - uses: dorny/paths-filter@v4
         id: filter
         with:
