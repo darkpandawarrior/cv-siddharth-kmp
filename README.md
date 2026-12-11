@@ -78,3 +78,5 @@ The design system is `CvTheme` and `CvComponents.kt` in `cmp-shared`. It deliber
 ## License
 
 The code is MIT. The content is all rights reserved: the CV text and resume, photographs, project write-ups and my personal branding. `LICENSE` has the exact split and the paths each half covers.
+
+<!-- required-checks proof 2026-12-11: docs-only change -->
