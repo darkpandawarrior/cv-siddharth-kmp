@@ -1,5 +1,5 @@
 [versions]
-agp = "9.6.0-alpha08"
+agp = "9.6.0-alpha09"
 detekt = "2.0.0-alpha.7"
 ktlintPlugin = "15.0.0"
 ktlintEngine = "1.7.1"
